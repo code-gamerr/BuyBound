@@ -1,0 +1,307 @@
+/* BuyBound landing v2 — unmistakable glass layout (frontend-ship) */
+
+.bb-landing {
+  --bb-glass: rgba(12, 16, 26, 0.55);
+  --bb-line: rgba(255, 255, 255, 0.1);
+  --bb-ease: ease-out;
+}
+
+/* Full-bleed hero plane */
+.bb-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: min(92dvh, 58rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 80% 55% at 15% 10%, rgba(42, 103, 255, 0.28), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 90% 80%, rgba(52, 211, 153, 0.08), transparent 50%),
+    linear-gradient(180deg, #040507 0%, #07080b 55%, #0a0d14 100%);
+}
+
+.bb-hero-copy {
+  position: relative;
+  z-index: 2;
+  padding-top: 5.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.bb-brand {
+  font-size: clamp(4.5rem, 14vw, 9.5rem);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 0.88;
+  margin: 0;
+}
+
+.bb-tagline {
+  margin-top: 1.25rem;
+  max-width: 28rem;
+  font-size: clamp(1.15rem, 2.4vw, 1.45rem);
+  line-height: 1.35;
+  color: var(--muted);
+}
+
+.bb-cta-row {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.bb-stage-bleed {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  border-top: 1px solid var(--bb-line);
+  background: rgba(7, 8, 11, 0.65);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+}
+
+.bb-stage-inner {
+  max-width: var(--shell);
+  margin-inline: auto;
+  padding: 1rem max(var(--gutter), env(safe-area-inset-left)) 1.25rem;
+}
+
+/* Manifesto strip — new visual */
+.bb-manifesto {
+  display: grid;
+  gap: 1px;
+  background: var(--bb-line);
+  border-block: 1px solid var(--bb-line);
+}
+
+@media (min-width: 768px) {
+  .bb-manifesto {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.bb-manifesto-cell {
+  background: var(--canvas);
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+}
+
+.bb-manifesto-cell strong {
+  display: block;
+  font-size: clamp(1.35rem, 3vw, 1.85rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+.bb-manifesto-cell span {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.bb-manifesto-cell:nth-child(2) {
+  background: color-mix(in srgb, var(--rz-blue) 12%, var(--canvas));
+}
+
+/* Big number metrics */
+.bb-stat-rail {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 900px) {
+  .bb-stat-rail {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+  }
+
+  .bb-stat-rail > * + * {
+    border-left: 1px solid var(--bb-line);
+    padding-left: 1.75rem;
+  }
+
+  .bb-stat-rail > * {
+    padding-right: 1.5rem;
+  }
+}
+
+.bb-stat-value {
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.bb-stat-label {
+  margin-top: 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+/* Numbered capability list (not card grid) */
+.bb-cap-list {
+  border-top: 1px solid var(--bb-line);
+}
+
+.bb-cap-row {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.75rem 0;
+  border-bottom: 1px solid var(--bb-line);
+  text-decoration: none;
+  color: inherit;
+  transition: background 160ms var(--bb-ease);
+}
+
+.bb-cap-row:hover {
+  background: rgba(42, 103, 255, 0.04);
+}
+
+@media (min-width: 800px) {
+  .bb-cap-row {
+    grid-template-columns: 4.5rem minmax(0, 1fr) 9rem;
+    align-items: baseline;
+    gap: 2rem;
+    padding: 2rem 0.5rem;
+  }
+}
+
+.bb-cap-num {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent-glow);
+  font-variant-numeric: tabular-nums;
+}
+
+.bb-cap-title {
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.bb-cap-body {
+  margin-top: 0.35rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  max-width: 36rem;
+}
+
+.bb-cap-go {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--accent-glow);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* Policy duel — full-bleed panel */
+.bb-duel-wrap {
+  background:
+    linear-gradient(180deg, transparent, rgba(42, 103, 255, 0.06)),
+    var(--canvas-2);
+  border-block: 1px solid var(--bb-line);
+}
+
+.bb-duel {
+  display: grid;
+  gap: 0;
+  border: 1px solid var(--bb-line);
+  border-radius: 1.5rem;
+  overflow: hidden;
+  background: rgba(8, 10, 16, 0.85);
+  backdrop-filter: blur(16px);
+}
+
+@media (min-width: 700px) {
+  .bb-duel {
+    grid-template-columns: 1fr auto 1fr;
+  }
+}
+
+.bb-duel-cell {
+  padding: 2rem 1.75rem 2.25rem;
+  min-width: 0;
+}
+
+.bb-duel-mid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  border-block: 1px solid var(--bb-line);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+@media (min-width: 700px) {
+  .bb-duel-mid {
+    border-block: none;
+    border-inline: 1px solid var(--bb-line);
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    padding: 1.5rem 0.75rem;
+  }
+}
+
+.bb-duel-amount {
+  margin-top: 1.25rem;
+  font-size: clamp(3.5rem, 8vw, 5.5rem);
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  line-height: 0.95;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Scene track */
+.bb-track {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.bb-track-card {
+  flex: 0 0 min(78vw, 16.5rem);
+  scroll-snap-align: start;
+  padding: 1.25rem;
+  border-radius: 1.15rem;
+  border: 1px solid var(--bb-line);
+  background: rgba(18, 21, 28, 0.7);
+  backdrop-filter: blur(14px);
+  min-height: 9.5rem;
+}
+
+.bb-track-card:hover {
+  border-color: rgba(42, 103, 255, 0.4);
+}
+
+.bb-track-num {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent-glow);
+}
+
+.bb-footer-cta {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 70% 80% at 50% 120%, rgba(42, 103, 255, 0.35), transparent 55%),
+    #040507;
+  border-top: 1px solid var(--bb-line);
+}

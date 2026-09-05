@@ -1,0 +1,181 @@
+id,name,category,brand,color,size,price,competitor_price,inventory,delivery_days,ai_score
+sku-lap-0001,CodeBook Ryzen 5 32GB,laptop,CodeBook,space-gray,,67097,69635,0,2,40
+sku-lap-0002,ThinAir Ryzen 7 32GB,laptop,ThinAir,space-gray,,108562,111165,25,2,83
+sku-gif-0003,CraftLine Gold Gift Set,gift,CraftLine,gold,,2775,2978,0,2,41
+sku-acc-0004,CareKit Essentials Pack,accessory,CareKit,multi,,1851,1838,25,1,59
+sku-ele-0005,SoundWave Electronics Blue,electronics,SoundWave,blue,,21598,21119,40,,77
+sku-run-0006,AeroPace White Runner 7,running_shoes,AeroPace,white,7,3906,3767,8,1,57
+sku-lap-0007,ThinAir Ryzen 7 32GB,laptop,ThinAir,black,,119938,122528,12,1,59
+sku-lap-0008,PixelForge Intel i5 16GB,laptop,PixelForge,black,,77503,81493,0,1,71
+sku-acc-0009,PackLite Essentials Pack,accessory,PackLite,multi,,1541,1635,8,5,44
+sku-ele-0010,VoltEdge Electronics Black,electronics,VoltEdge,black,,19393,20159,3,,58
+sku-run-0011,AeroPace Navy Runner 11,running_shoes,AeroPace,navy,11,6041,5603,40,1,73
+sku-lap-0012,CodeBook Ryzen 5 32GB,laptop,CodeBook,silver,,113103,108604,12,5,56
+sku-gif-0013,Heritage Blue Gift Set,gift,Heritage,blue,,1794,1924,0,5,67
+sku-acc-0014,StridePro Essentials Pack,accessory,StridePro,white,,1922,1955,12,,58
+sku-lap-0015,ThinAir Ryzen 7 16GB,laptop,ThinAir,black,,113503,104776,8,3,71
+sku-run-0016,StridePro Black Runner 10,running_shoes,StridePro,black,10,2565,2411,40,,51
+sku-lap-0017,ByteWorks Intel i5 8GB,laptop,ByteWorks,black,,62759,65067,40,,77
+sku-gif-0018,AuraHome Gold Gift Set,gift,AuraHome,gold,,1490,1386,0,2,72
+sku-acc-0019,StridePro Essentials Pack,accessory,StridePro,black,,1648,1576,0,,56
+sku-ele-0020,SoundWave Electronics Blue,electronics,SoundWave,blue,,10124,9661,8,,71
+sku-run-0021,NimbusRun Navy Runner 10,running_shoes,NimbusRun,navy,10,5333,4989,0,2,81
+sku-lap-0022,CodeBook Ryzen 7 8GB,laptop,CodeBook,black,,42943,41838,25,5,63
+sku-gif-0023,CraftLine Gold Gift Set,gift,CraftLine,gold,,2780,2946,0,5,70
+sku-acc-0024,StridePro Essentials Pack,accessory,StridePro,black,,390,384,0,2,48
+sku-ele-0025,VoltEdge Electronics Black,electronics,VoltEdge,black,,13417,12912,8,1,79
+sku-run-0026,FleetFoot Grey Runner 8,running_shoes,FleetFoot,grey,8,3554,3820,0,3,38
+sku-lap-0027,CodeBook Ryzen 7 32GB,laptop,CodeBook,black,,100908,93753,0,,39
+sku-gif-0028,CraftLine Gold Gift Set,gift,CraftLine,gold,,7792,7890,0,,77
+sku-lap-0029,ByteWorks Intel i7 8GB,laptop,ByteWorks,black,,69178,71570,25,2,76
+sku-ele-0030,VoltEdge Electronics White,electronics,VoltEdge,white,,3376,3441,8,1,48
+sku-run-0031,FleetFoot White Runner 8,running_shoes,FleetFoot,white,8,4858,4756,0,1,74
+sku-lap-0032,ByteWorks Ryzen 7 8GB,laptop,ByteWorks,space-gray,,48576,45587,3,2,73
+sku-gif-0033,CraftLine Blue Gift Set,gift,CraftLine,blue,,6130,5898,40,,38
+sku-acc-0034,StridePro Essentials Pack,accessory,StridePro,white,,1897,1746,0,3,75
+sku-ele-0035,VoltEdge Electronics Black,electronics,VoltEdge,black,,19076,19261,8,,79
+sku-lap-0036,ThinAir Intel i5 8GB,laptop,ThinAir,black,,83392,78696,12,,85
+sku-lap-0037,CodeBook Ryzen 7 32GB,laptop,CodeBook,silver,,67705,66119,0,,86
+sku-gif-0038,CraftLine Gold Gift Set,gift,CraftLine,gold,,1968,2056,3,,86
+sku-acc-0039,StridePro Essentials Pack,accessory,StridePro,multi,,1811,1776,0,,65
+sku-ele-0040,SoundWave Electronics Black,electronics,SoundWave,black,,12456,13044,40,3,77
+sku-run-0041,AeroPace Grey Runner 9,running_shoes,AeroPace,grey,9,4281,4129,40,1,36
+sku-lap-0042,CodeBook Intel i5 16GB,laptop,CodeBook,silver,,111098,104137,0,3,71
+sku-lap-0043,ThinAir Ryzen 7 32GB,laptop,ThinAir,silver,,92153,98427,12,1,39
+sku-acc-0044,PackLite Essentials Pack,accessory,PackLite,multi,,1557,1656,25,1,77
+sku-ele-0045,VoltEdge Electronics White,electronics,VoltEdge,white,,23845,22423,12,3,78
+sku-run-0046,AeroPace Red Runner 11,running_shoes,AeroPace,red,11,4464,4702,12,5,85
+sku-lap-0047,ByteWorks Ryzen 7 32GB,laptop,ByteWorks,black,,95945,98641,8,5,77
+sku-gif-0048,AuraHome Brown Gift Set,gift,AuraHome,brown,,6010,6304,0,3,65
+sku-acc-0049,PackLite Essentials Pack,accessory,PackLite,black,,1047,995,12,,66
+sku-lap-0050,NovaTech Intel i7 8GB,laptop,NovaTech,space-gray,,35725,35297,40,1,50
+sku-run-0051,StridePro Grey Runner 8,running_shoes,StridePro,grey,8,5805,6258,12,,74
+sku-lap-0052,ByteWorks Intel i5 16GB,laptop,ByteWorks,silver,,55860,55633,40,,50
+sku-gif-0053,AuraHome Gold Gift Set,gift,AuraHome,gold,,6344,6112,0,3,44
+sku-acc-0054,StridePro Essentials Pack,accessory,StridePro,multi,,1645,1622,0,2,69
+sku-ele-0055,VoltEdge Electronics White,electronics,VoltEdge,white,,7776,8279,8,5,59
+sku-run-0056,NimbusRun Black Runner 9,running_shoes,NimbusRun,black,9,4445,4723,40,5,66
+sku-lap-0057,ThinAir Ryzen 7 32GB,laptop,ThinAir,silver,,98653,96066,8,1,69
+sku-gif-0058,Heritage Gold Gift Set,gift,Heritage,gold,,1186,1116,8,,59
+sku-acc-0059,CareKit Essentials Pack,accessory,CareKit,black,,868,920,40,3,83
+sku-ele-0060,VoltEdge Electronics White,electronics,VoltEdge,white,,16410,16513,25,1,39
+sku-run-0061,StridePro Black Runner 8,running_shoes,StridePro,black,8,3632,3429,12,1,64
+sku-lap-0062,PixelForge Ryzen 5 8GB,laptop,PixelForge,silver,,114414,118411,25,,78
+sku-gif-0063,GiftBox Co Gold Gift Set,gift,GiftBox Co,gold,,1121,1180,25,,54
+sku-lap-0064,ByteWorks Intel i5 8GB,laptop,ByteWorks,space-gray,,80507,82587,8,,61
+sku-ele-0065,VoltEdge Electronics Black,electronics,VoltEdge,black,,12867,12784,40,,68
+sku-run-0066,CloudStep Red Runner 11,running_shoes,CloudStep,red,11,5959,6269,8,5,50
+sku-lap-0067,CodeBook Ryzen 5 16GB,laptop,CodeBook,silver,,66962,68144,12,5,66
+sku-gif-0068,CraftLine Blue Gift Set,gift,CraftLine,blue,,3287,3392,12,3,47
+sku-acc-0069,StridePro Essentials Pack,accessory,StridePro,black,,1199,1149,40,,76
+sku-ele-0070,GlowTech Electronics White,electronics,GlowTech,white,,1564,1494,3,1,72
+sku-lap-0071,PixelForge Intel i5 32GB,laptop,PixelForge,silver,,90770,88312,12,,49
+sku-lap-0072,CodeBook Ryzen 7 32GB,laptop,CodeBook,black,,76358,76796,25,1,65
+sku-gif-0073,AuraHome Blue Gift Set,gift,AuraHome,blue,,7319,6999,3,2,69
+sku-acc-0074,StridePro Essentials Pack,accessory,StridePro,multi,,310,319,3,,75
+sku-ele-0075,VoltEdge Electronics Black,electronics,VoltEdge,black,,19809,19741,8,3,38
+sku-run-0076,CloudStep Grey Runner 7,running_shoes,CloudStep,grey,7,2534,2361,8,5,44
+sku-lap-0077,ByteWorks Ryzen 7 32GB,laptop,ByteWorks,silver,,67529,70386,12,1,63
+sku-lap-0078,PixelForge Ryzen 7 32GB,laptop,PixelForge,black,,75025,69746,12,,40
+sku-acc-0079,StridePro Essentials Pack,accessory,StridePro,black,,1329,1223,0,1,79
+sku-ele-0080,GlowTech Electronics White,electronics,GlowTech,white,,2068,2136,3,2,49
+sku-run-0081,CloudStep Red Runner 8,running_shoes,CloudStep,red,8,5481,5239,12,1,38
+sku-lap-0082,ThinAir Intel i5 32GB,laptop,ThinAir,silver,,92559,95353,8,1,40
+sku-gif-0083,Heritage Gold Gift Set,gift,Heritage,gold,,5444,5088,0,3,71
+sku-acc-0084,StridePro Essentials Pack,accessory,StridePro,black,,1261,1344,8,,72
+sku-lap-0085,NovaTech Ryzen 5 16GB,laptop,NovaTech,black,,46958,46269,3,5,79
+sku-run-0086,NimbusRun White Runner 10,running_shoes,NimbusRun,white,10,6505,6076,8,1,84
+sku-lap-0087,NovaTech Intel i7 32GB,laptop,NovaTech,black,,106117,98547,8,5,52
+sku-gif-0088,CraftLine Blue Gift Set,gift,CraftLine,blue,,7714,7246,8,,70
+sku-acc-0089,StridePro Essentials Pack,accessory,StridePro,white,,389,414,40,2,42
+sku-ele-0090,GlowTech Electronics Black,electronics,GlowTech,black,,24480,25284,12,3,50
+sku-run-0091,NimbusRun Red Runner 8,running_shoes,NimbusRun,red,8,5141,5147,12,2,85
+sku-lap-0092,NovaTech Intel i7 32GB,laptop,NovaTech,silver,,35335,34196,25,3,65
+sku-gif-0093,AuraHome Blue Gift Set,gift,AuraHome,blue,,4229,4018,40,3,84
+sku-acc-0094,CareKit Essentials Pack,accessory,CareKit,black,,1724,1838,25,5,59
+sku-ele-0095,GlowTech Electronics Blue,electronics,GlowTech,blue,,17229,17235,0,1,41
+sku-run-0096,FleetFoot Grey Runner 7,running_shoes,FleetFoot,grey,7,7917,8386,8,2,56
+sku-lap-0097,ByteWorks Intel i5 32GB,laptop,ByteWorks,black,,45526,46796,40,3,37
+sku-gif-0098,Heritage Tan Gift Set,gift,Heritage,tan,,2362,2337,0,,41
+sku-lap-0099,NovaTech Intel i5 16GB,laptop,NovaTech,space-gray,,38793,40631,3,1,61
+sku-ele-0100,GlowTech Electronics Blue,electronics,GlowTech,blue,,6569,6684,0,2,66
+sku-run-0101,FleetFoot Navy Runner 8,running_shoes,FleetFoot,navy,8,5776,5738,3,,53
+sku-lap-0102,ByteWorks Intel i5 16GB,laptop,ByteWorks,space-gray,,92897,89911,12,3,59
+sku-gif-0103,GiftBox Co Brown Gift Set,gift,GiftBox Co,brown,,3623,3666,3,,77
+sku-acc-0104,CareKit Essentials Pack,accessory,CareKit,multi,,1358,1411,40,,73
+sku-ele-0105,GlowTech Electronics White,electronics,GlowTech,white,,8539,8337,40,,83
+sku-lap-0106,ThinAir Intel i5 16GB,laptop,ThinAir,black,,117241,113656,0,,55
+sku-lap-0107,NovaTech Intel i5 16GB,laptop,NovaTech,space-gray,,52321,52579,3,,82
+sku-gif-0108,AuraHome Brown Gift Set,gift,AuraHome,brown,,1115,1198,40,2,85
+sku-acc-0109,CareKit Essentials Pack,accessory,CareKit,black,,1297,1269,8,1,72
+sku-ele-0110,VoltEdge Electronics Blue,electronics,VoltEdge,blue,,4549,4528,0,,76
+sku-run-0111,StridePro Grey Runner 9,running_shoes,StridePro,grey,9,7317,6895,0,5,41
+sku-lap-0112,ThinAir Intel i7 32GB,laptop,ThinAir,black,,85939,88283,3,5,76
+sku-lap-0113,CodeBook Ryzen 7 16GB,laptop,CodeBook,silver,,71665,70180,25,1,58
+sku-acc-0114,PackLite Essentials Pack,accessory,PackLite,white,,323,306,3,5,87
+sku-ele-0115,VoltEdge Electronics Black,electronics,VoltEdge,black,,22026,23686,12,,43
+sku-run-0116,FleetFoot Navy Runner 7,running_shoes,FleetFoot,navy,7,6539,6241,12,2,52
+sku-lap-0117,ThinAir Intel i5 8GB,laptop,ThinAir,space-gray,,57870,61263,25,1,55
+sku-gif-0118,Heritage Tan Gift Set,gift,Heritage,tan,,928,916,25,2,63
+sku-acc-0119,CareKit Essentials Pack,accessory,CareKit,white,,1124,1204,0,,81
+sku-lap-0120,ByteWorks Ryzen 5 16GB,laptop,ByteWorks,silver,,119322,128840,0,1,40
+sku-run-0121,CloudStep Red Runner 8,running_shoes,CloudStep,red,8,2537,2587,3,2,73
+sku-lap-0122,ByteWorks Ryzen 7 32GB,laptop,ByteWorks,silver,,101262,94767,8,,56
+sku-gif-0123,GiftBox Co Gold Gift Set,gift,GiftBox Co,gold,,6475,6399,3,1,78
+sku-acc-0124,CareKit Essentials Pack,accessory,CareKit,black,,1902,1881,0,1,86
+sku-ele-0125,SoundWave Electronics Blue,electronics,SoundWave,blue,,20216,19664,12,,83
+sku-run-0126,NimbusRun Black Runner 9,running_shoes,NimbusRun,black,9,6917,6478,3,3,65
+sku-lap-0127,ThinAir Intel i7 32GB,laptop,ThinAir,space-gray,,107909,112443,0,3,77
+sku-gif-0128,AuraHome Brown Gift Set,gift,AuraHome,brown,,2737,2653,40,,44
+sku-acc-0129,PackLite Essentials Pack,accessory,PackLite,white,,341,348,25,2,40
+sku-ele-0130,GlowTech Electronics Blue,electronics,GlowTech,blue,,13326,12986,8,5,55
+sku-run-0131,FleetFoot Red Runner 7,running_shoes,FleetFoot,red,7,2429,2527,0,2,63
+sku-lap-0132,NovaTech Intel i7 8GB,laptop,NovaTech,silver,,89286,92928,0,3,78
+sku-gif-0133,GiftBox Co Blue Gift Set,gift,GiftBox Co,blue,,2305,2140,12,5,84
+sku-lap-0134,ThinAir Ryzen 7 16GB,laptop,ThinAir,silver,,78006,77973,0,1,80
+sku-ele-0135,SoundWave Electronics Blue,electronics,SoundWave,blue,,3360,3490,40,5,39
+sku-run-0136,CloudStep Red Runner 10,running_shoes,CloudStep,red,10,6696,6846,25,5,45
+sku-lap-0137,ByteWorks Intel i7 16GB,laptop,ByteWorks,silver,,46550,43614,40,5,82
+sku-gif-0138,AuraHome Tan Gift Set,gift,AuraHome,tan,,6881,6892,0,2,84
+sku-acc-0139,CareKit Essentials Pack,accessory,CareKit,multi,,682,655,0,1,73
+sku-ele-0140,SoundWave Electronics Blue,electronics,SoundWave,blue,,6803,6763,8,,76
+sku-lap-0141,ByteWorks Intel i5 32GB,laptop,ByteWorks,silver,,54785,54512,0,5,39
+sku-lap-0142,PixelForge Ryzen 5 8GB,laptop,PixelForge,silver,,39928,42047,3,1,72
+sku-gif-0143,Heritage Gold Gift Set,gift,Heritage,gold,,3132,3132,8,,88
+sku-acc-0144,CareKit Essentials Pack,accessory,CareKit,white,,1232,1141,0,,63
+sku-ele-0145,GlowTech Electronics Blue,electronics,GlowTech,blue,,12923,12690,3,3,85
+sku-run-0146,CloudStep Black Runner 9,running_shoes,CloudStep,black,9,2773,2722,25,,56
+sku-lap-0147,CodeBook Ryzen 5 16GB,laptop,CodeBook,black,,80850,83417,25,3,59
+sku-lap-0148,PixelForge Intel i5 8GB,laptop,PixelForge,space-gray,,119674,119836,8,,48
+sku-acc-0149,CareKit Essentials Pack,accessory,CareKit,multi,,662,617,0,2,67
+sku-ele-0150,GlowTech Electronics Blue,electronics,GlowTech,blue,,22689,23117,40,3,46
+sku-run-0151,FleetFoot Navy Runner 10,running_shoes,FleetFoot,navy,10,2356,2422,3,5,49
+sku-lap-0152,ByteWorks Intel i7 32GB,laptop,ByteWorks,space-gray,,96473,99225,3,2,68
+sku-gif-0153,GiftBox Co Tan Gift Set,gift,GiftBox Co,tan,,7062,7483,0,,58
+sku-acc-0154,PackLite Essentials Pack,accessory,PackLite,black,,782,739,40,1,67
+sku-lap-0155,ThinAir Intel i7 16GB,laptop,ThinAir,silver,,64101,68515,3,5,40
+sku-run-0156,CloudStep Navy Runner 7,running_shoes,CloudStep,navy,7,4609,4767,40,1,53
+sku-lap-0157,NovaTech Intel i5 8GB,laptop,NovaTech,black,,96486,88848,12,5,44
+sku-gif-0158,GiftBox Co Brown Gift Set,gift,GiftBox Co,brown,,2445,2268,0,3,64
+sku-acc-0159,StridePro Essentials Pack,accessory,StridePro,black,,1421,1451,0,,80
+sku-ele-0160,SoundWave Electronics White,electronics,SoundWave,white,,1050,1006,3,,77
+sku-run-0161,StridePro Red Runner 9,running_shoes,StridePro,red,9,2553,2555,12,,65
+sku-lap-0162,CodeBook Ryzen 7 8GB,laptop,CodeBook,black,,83928,77431,25,3,82
+sku-gif-0163,AuraHome Tan Gift Set,gift,AuraHome,tan,,3385,3554,3,,79
+sku-acc-0164,CareKit Essentials Pack,accessory,CareKit,white,,1860,1924,0,2,37
+sku-ele-0165,VoltEdge Electronics Black,electronics,VoltEdge,black,,7535,8057,3,1,65
+sku-run-0166,CloudStep Black Runner 8,running_shoes,CloudStep,black,8,4342,4537,40,3,86
+sku-lap-0167,PixelForge Intel i7 16GB,laptop,PixelForge,silver,,92636,99657,3,5,86
+sku-gif-0168,AuraHome Brown Gift Set,gift,AuraHome,brown,,1145,1235,12,5,41
+sku-lap-0169,CodeBook Intel i7 8GB,laptop,CodeBook,silver,,75172,77789,12,5,37
+sku-ele-0170,GlowTech Electronics White,electronics,GlowTech,white,,9995,10711,40,,58
+sku-run-0171,FleetFoot Navy Runner 7,running_shoes,FleetFoot,navy,7,3168,3310,25,,84
+sku-lap-0172,PixelForge Intel i5 16GB,laptop,PixelForge,silver,,109348,103284,12,1,43
+sku-gif-0173,AuraHome Gold Gift Set,gift,AuraHome,gold,,5820,6248,0,3,68
+sku-acc-0174,CareKit Essentials Pack,accessory,CareKit,white,,735,728,25,3,79
+sku-ele-0175,VoltEdge Electronics Black,electronics,VoltEdge,black,,5446,5160,8,1,55
+sku-lap-0176,PixelForge Ryzen 7 8GB,laptop,PixelForge,black,,107088,113793,3,,47
+sku-lap-0177,ThinAir Ryzen 7 16GB,laptop,ThinAir,space-gray,,38444,38888,12,3,54
+sku-gif-0178,GiftBox Co Gold Gift Set,gift,GiftBox Co,gold,,6799,6880,40,5,63
+sku-acc-0179,CareKit Essentials Pack,accessory,CareKit,white,,461,467,25,,62
+sku-ele-0180,GlowTech Electronics Black,electronics,GlowTech,black,,17976,17011,3,2,57

@@ -1,0 +1,52 @@
+{
+  "name": "ai-commerce-growth",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "python -m pytest -q",
+    "demo:api": "node scripts/demo-api.mjs",
+    "validate:1000": "node scripts/validate-1000.mjs",
+    "test:governance": "node scripts/tier1-smoke.mjs",
+    "verify:audit": "node scripts/verify-audit-chain.mjs",
+    "test:audit-tamper": "node scripts/audit-tamper-test.mjs",
+    "ml:catalog": "python ml/generate_catalog.py",
+    "ml:load-catalog": "python ml/load_catalog.py",
+    "ml:embed": "python ml/embed_catalog.py",
+    "ml:serve": "python ml/server.py",
+    "ml:setup": "python ml/generate_catalog.py && python ml/embed_catalog.py",
+    "ml:sample-data": "python ml/generate_sample_interactions.py",
+    "ml:ingest": "python ml/ingest_user_dataset.py",
+    "ml:ingest:userset": "python ml/ingest_data_userset.py",
+    "ml:train": "python ml/train_conversion.py",
+    "ml:train:reactivation": "python ml/train_reactivation.py",
+    "ml:phase2": "python ml/ingest_user_dataset.py --fallback-synthetic && python ml/train_conversion.py"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lenis": "^1.3.26",
+    "lucide-react": "^1.34.0",
+    "motion": "^13.1.1",
+    "next": "16.3.2",
+    "razorpay": "^2.9.8",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "tailwind-merge": "^3.6.0",
+    "uuid": "^14.0.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/uuid": "^10.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.2",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

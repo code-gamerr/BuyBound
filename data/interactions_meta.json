@@ -1,0 +1,9 @@
+{
+  "source": "data/userset/Ecommerce.csv",
+  "rows": 25000,
+  "eligible_rows": 25000,
+  "raw_evaluation_attempts": 25000,
+  "rejected_pairs": 0,
+  "purchase_rate": 0.2246,
+  "path": "data\\interactions.csv"
+}

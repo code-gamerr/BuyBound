@@ -1,0 +1,17 @@
+{
+  "observed_at": "2026-08-30",
+  "payment_mode": "razorpay_test",
+  "browser_checkout": true,
+  "razorpay_order_id": "order_TW4U9WBY7pNl3J",
+  "razorpay_payment_id": "pay_TW4Yn694PlkG7l",
+  "capture_result": "gateway_error",
+  "reconciliation_result": "paid",
+  "provider_signed_webhook_observed": false,
+  "decline_card_rehearsal_observed": false,
+  "status": "PARTIAL",
+  "notes": [
+    "Hosted Razorpay test checkout completed in the browser.",
+    "Payment was observed as paid through the provider reconciliation path.",
+    "A provider-signed webhook was not observed because no webhook secret/public callback was configured."
+  ]
+}

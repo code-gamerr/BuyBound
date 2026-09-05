@@ -1,0 +1,11 @@
+{
+  "model_id": "hyp1231/blair-roberta-base",
+  "device": "cpu",
+  "pooling": "cls",
+  "phase": "pretrained_retrieval",
+  "catalog_source": "csv:Products.csv",
+  "catalog_hash": "2213756ccb8f5c4ccc48a65e49dc1e5f99f0f324ca0ec88a08a3dd858b6cb289",
+  "product_count": 500,
+  "embedding_dim": 768,
+  "embeddings_path": "models\\catalog_embeddings.npz"
+}

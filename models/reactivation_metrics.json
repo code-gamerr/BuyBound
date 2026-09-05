@@ -1,0 +1,186 @@
+{
+  "status": "trained",
+  "model_type": "LogisticRegression",
+  "task": "customer_reactivation",
+  "features": [
+    "recency_days",
+    "frequency",
+    "monetary_total",
+    "avg_order_value",
+    "tenure_days",
+    "distinct_products",
+    "country"
+  ],
+  "numeric_features": [
+    "recency_days",
+    "frequency",
+    "monetary_total",
+    "avg_order_value",
+    "tenure_days",
+    "distinct_products"
+  ],
+  "train_customers": 3956,
+  "test_customers": 989,
+  "train_auc_roc": 0.8232903986497203,
+  "test_auc_roc": 0.7708286621823617,
+  "auc_gap": 0.05246173646735863,
+  "train_log_loss": 0.5163853119694877,
+  "test_log_loss": 0.5608503807477534,
+  "operating_threshold": 0.53,
+  "precision_at_operating_threshold": 0.5741239892183289,
+  "recall_at_operating_threshold": 0.665625,
+  "accuracy_at_operating_threshold": 0.7320525783619818,
+  "calibration_by_decile": [
+    {
+      "decile": 1,
+      "count": 99,
+      "predicted_mean": 0.06427994675503713,
+      "actual_rate": 0.12121212121212122
+    },
+    {
+      "decile": 2,
+      "count": 99,
+      "predicted_mean": 0.1376231179405657,
+      "actual_rate": 0.1111111111111111
+    },
+    {
+      "decile": 3,
+      "count": 99,
+      "predicted_mean": 0.21802486204364735,
+      "actual_rate": 0.13131313131313133
+    },
+    {
+      "decile": 4,
+      "count": 99,
+      "predicted_mean": 0.2819461902142249,
+      "actual_rate": 0.1717171717171717
+    },
+    {
+      "decile": 5,
+      "count": 99,
+      "predicted_mean": 0.3677401223052088,
+      "actual_rate": 0.20202020202020202
+    },
+    {
+      "decile": 6,
+      "count": 98,
+      "predicted_mean": 0.45761718458598677,
+      "actual_rate": 0.2857142857142857
+    },
+    {
+      "decile": 7,
+      "count": 99,
+      "predicted_mean": 0.5501123756882137,
+      "actual_rate": 0.3838383838383838
+    },
+    {
+      "decile": 8,
+      "count": 99,
+      "predicted_mean": 0.6461468161510342,
+      "actual_rate": 0.47474747474747475
+    },
+    {
+      "decile": 9,
+      "count": 99,
+      "predicted_mean": 0.765956206627148,
+      "actual_rate": 0.5656565656565656
+    },
+    {
+      "decile": 10,
+      "count": 99,
+      "predicted_mean": 0.9066770488774684,
+      "actual_rate": 0.7878787878787878
+    }
+  ],
+  "class_counts": {
+    "0": 3346,
+    "1": 1599
+  },
+  "thin_history_customers": 1556,
+  "thin_history_positive_rate": 0.11889460154241645,
+  "top_coefficients": [
+    {
+      "feature": "country_Denmark",
+      "coefficient": 1.2243120659866438
+    },
+    {
+      "feature": "country_Unspecified",
+      "coefficient": 1.1686819529416541
+    },
+    {
+      "feature": "frequency",
+      "coefficient": 1.1531544777773077
+    },
+    {
+      "feature": "recency_days",
+      "coefficient": -0.949629675976385
+    },
+    {
+      "feature": "country_Cyprus",
+      "coefficient": -0.9463056166228927
+    },
+    {
+      "feature": "country_Netherlands",
+      "coefficient": -0.8454542006609932
+    },
+    {
+      "feature": "country_Norway",
+      "coefficient": -0.7753554085918161
+    },
+    {
+      "feature": "country_Malta",
+      "coefficient": 0.7623328802617636
+    },
+    {
+      "feature": "country_Italy",
+      "coefficient": -0.669025409149392
+    },
+    {
+      "feature": "country_Japan",
+      "coefficient": 0.6491239145221719
+    }
+  ],
+  "model_version": "70852c2b170a5e03-2026-08-30T120411.133016+0000",
+  "training_snapshot_hash": "70852c2b170a5e03ccc3d1eb6d9d06705797c53aeeded5e5fe3ff5463596bd47",
+  "generated_at": "2026-08-30T12:04:11.133016+00:00",
+  "random_seed": 42,
+  "customer_split_overlap": 0,
+  "auc_quality_flags": {
+    "near_chance": false,
+    "probable_leakage": false
+  },
+  "fx_rate_gbp_to_inr": 105.0,
+  "cutoff": "2011-06-07T23:33:45",
+  "window_days": 90,
+  "window_end": "2011-09-05T23:33:45",
+  "customers_before_cutoff": 4945,
+  "positive_customers": 1599,
+  "negative_customers": 3346,
+  "category_bucketing": {
+    "method": "approximate keyword buckets from Description",
+    "authoritative": false,
+    "buckets": [
+      "electronics",
+      "fashion",
+      "gift",
+      "home",
+      "other"
+    ]
+  },
+  "temporal_leakage_check": {
+    "max_feature_date": "2011-06-07T16:42:00",
+    "min_label_date": "2011-06-08T08:02:00",
+    "max_feature_date_le_cutoff": true,
+    "min_label_date_gt_cutoff": true
+  },
+  "cleaning": {
+    "raw_rows": 1067371,
+    "dropped_missing_customer_id": 243007,
+    "dropped_cancelled_invoices": 19494,
+    "dropped_non_product_codes": 5699,
+    "dropped_negative_quantity_or_price": 25700,
+    "dropped_invalid_dates": 0,
+    "remaining_valid_transaction_rows": 802696
+  },
+  "source": "UCI Online Retail II"
+}

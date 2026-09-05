@@ -1,0 +1,8 @@
+{
+  "count": 1000,
+  "seed": 42,
+  "elapsed_ms": 3396.31,
+  "report_sha256": "f2d4fd3cd8119126c70787ea9d0ffe20ccab2480741ddf997c7b091dde510b27",
+  "reproducible": true,
+  "measured_at": "2026-08-30T12:51:18.174Z"
+}

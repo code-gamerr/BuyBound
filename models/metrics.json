@@ -1,0 +1,101 @@
+{
+  "status": "trained",
+  "model_type": "LogisticRegression",
+  "features": [
+    "price_gap",
+    "delivery_gap",
+    "category_match",
+    "attribute_match_score",
+    "product_review_score",
+    "buyer_category_affinity",
+    "discount_applied"
+  ],
+  "train_rows": 20000,
+  "test_rows": 5000,
+  "eligible_rows": 25000,
+  "dataset_source": "data/userset/Ecommerce.csv",
+  "raw_evaluation_attempts": 25000,
+  "generation_attempts": 25000,
+  "random_seed": 42,
+  "test_size": 0.2,
+  "operating_threshold": 0.09,
+  "train_auc_roc": 0.732931220323939,
+  "test_auc_roc": 0.7312161981831801,
+  "train_log_loss": 0.4616058185225285,
+  "test_log_loss": 0.46244015546750417,
+  "precision_at_operating_threshold": 0.3472353870458136,
+  "recall_at_operating_threshold": 0.9786286731967943,
+  "accuracy_at_operating_threshold": 0.582,
+  "positive_rate_test": 0.2246,
+  "class_counts": {
+    "0": 19384,
+    "1": 5616
+  },
+  "calibration_by_decile": [
+    {
+      "decile": 1,
+      "count": 500,
+      "predicted_mean": 0.02362196494626946,
+      "actual_rate": 0.0
+    },
+    {
+      "decile": 2,
+      "count": 500,
+      "predicted_mean": 0.06675175313365633,
+      "actual_rate": 0.0
+    },
+    {
+      "decile": 3,
+      "count": 500,
+      "predicted_mean": 0.07509172654353802,
+      "actual_rate": 0.0
+    },
+    {
+      "decile": 4,
+      "count": 500,
+      "predicted_mean": 0.08644822866619321,
+      "actual_rate": 0.166
+    },
+    {
+      "decile": 5,
+      "count": 500,
+      "predicted_mean": 0.158159968382551,
+      "actual_rate": 0.336
+    },
+    {
+      "decile": 6,
+      "count": 500,
+      "predicted_mean": 0.29363043047520837,
+      "actual_rate": 0.336
+    },
+    {
+      "decile": 7,
+      "count": 500,
+      "predicted_mean": 0.378335961724614,
+      "actual_rate": 0.336
+    },
+    {
+      "decile": 8,
+      "count": 500,
+      "predicted_mean": 0.3833570521616796,
+      "actual_rate": 0.358
+    },
+    {
+      "decile": 9,
+      "count": 500,
+      "predicted_mean": 0.38963416347771584,
+      "actual_rate": 0.388
+    },
+    {
+      "decile": 10,
+      "count": 500,
+      "predicted_mean": 0.3975762981991656,
+      "actual_rate": 0.326
+    }
+  ],
+  "model_version": "5d78fed3bad88e3d-2026-08-30T111732.761266+0000",
+  "training_snapshot_hash": "5d78fed3bad88e3d303ce2c37a1675015f81879cbb657024448e4dce05325d3d",
+  "generated_at": "2026-08-30T11:17:32.761266+00:00",
+  "trained_at": "2026-08-30T11:17:32.761266+00:00",
+  "artifact": "models\\conversion_model.joblib"
+}
