@@ -8,11 +8,12 @@
 
 ```bash
 npm install
-python -m venv .venv && .\.venv\Scripts\activate
+python3 -m venv .venv
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 pip install -r ml/requirements.txt
 
 # Phase 1 — BLaIR retrieval
-$env:MODEL_ID="hyp1231/blair-roberta-base"
+# Optional: export MODEL_ID="hyp1231/blair-roberta-base"
 npm run ml:setup          # catalog + embeddings
 npm run ml:train:reactivation # UCI Online Retail II real-data model
 npm run ml:serve          # terminal 1 — :8001
